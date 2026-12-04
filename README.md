@@ -7,7 +7,8 @@
 
 ## Viktigt vid publicering på Render
 Lägg till en Environment Variable i Render:
-- Key: `HOST_CODE`
+- Key: 4040
+
 - Value: välj en hemlig kod som bara spelledaren känner till.
 
 Spelledaren anger den här enda koden på startsidan. När spelledaren loggar in skapas (eller öppnas) det aktiva spelrummet. Spelarna behöver ingen kod: de väljer Spelarvy, skriver namn och tar en selfie. De går automatiskt med i det aktiva rummet.
