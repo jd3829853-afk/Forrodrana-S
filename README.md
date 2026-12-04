@@ -7,7 +7,7 @@
 
 ## Viktigt vid publicering på Render
 Lägg till en Environment Variable i Render:
-- Key: 4040
+- Key: HOST_CODE
 
 - Value: välj en hemlig kod som bara spelledaren känner till.
 
